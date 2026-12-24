@@ -1,7 +1,7 @@
 {
-  "version": "1.6",
-  "file": "perch-1.6.apk",
-  "size": 98490205,
-  "sha256": "7bb71a1503f665365a3f48c0cf77a26b9448901b4822925af13a5a06c51a93f0",
-  "notes": "Tabs listed by site with the latest in view, links that open in the background, and the tab you came from in orange."
+  "version": "1.7",
+  "file": "perch-1.7.apk",
+  "size": 98401558,
+  "sha256": "2bfaef988a843e84cc213a7db67d4b28c4f2839aa8e762a7816e2dda6b01c454",
+  "notes": "A new look in Tide, with Dune and Heather in Settings, real site names and icons, and smoother movement. Sites now have to ask before using the camera, microphone or location."
 }
