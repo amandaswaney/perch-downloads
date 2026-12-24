@@ -1,7 +1,7 @@
 {
-  "version": "1.5",
-  "file": "perch-1.5.apk",
-  "size": 98489921,
-  "sha256": "51d2397144527f4faa1ca850b37b56e73011a5e1ebd0f574ce2deb7eb5c047af",
-  "notes": "An x on each tab in the tab bar, picture-in-picture, and pull down to reload."
+  "version": "1.6",
+  "file": "perch-1.6.apk",
+  "size": 98490205,
+  "sha256": "7bb71a1503f665365a3f48c0cf77a26b9448901b4822925af13a5a06c51a93f0",
+  "notes": "Tabs listed by site with the latest in view, links that open in the background, and the tab you came from in orange."
 }
