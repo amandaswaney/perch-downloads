@@ -1,5 +1,5 @@
 # Perch downloads
 
-App files for Perch, an Android browser. Each version is on the [Releases](../../releases) page.
+App files for Perch, an Android browser. `latest.json` names the newest one.
 
-The app checks this page for new versions.
+The app reads that file to find new versions.
