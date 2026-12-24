@@ -1,7 +1,7 @@
 {
-  "version": "1.4",
-  "file": "perch-1.4.apk",
-  "size": 98480149,
-  "sha256": "cede7139bc7621f04604c8d9c85c09a012610fa70aa834ada07da6be5bafae7b",
-  "notes": "Fixes the full-screen video controls, and full screen on sites that embed videos."
+  "version": "1.5",
+  "file": "perch-1.5.apk",
+  "size": 98489921,
+  "sha256": "51d2397144527f4faa1ca850b37b56e73011a5e1ebd0f574ce2deb7eb5c047af",
+  "notes": "An x on each tab in the tab bar, picture-in-picture, and pull down to reload."
 }
