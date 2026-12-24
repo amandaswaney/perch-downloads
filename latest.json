@@ -1,7 +1,7 @@
 {
-  "version": "1.7",
-  "file": "perch-1.7.apk",
-  "size": 98401558,
-  "sha256": "2bfaef988a843e84cc213a7db67d4b28c4f2839aa8e762a7816e2dda6b01c454",
-  "notes": "A new look in Tide, with Dune and Heather in Settings, real site names and icons, and smoother movement. Sites now have to ask before using the camera, microphone or location."
+  "version": "1.7.1",
+  "file": "perch-1.7.1.apk",
+  "size": 98401678,
+  "sha256": "6d4c07939b076c23b7818823cef64f4cf886ccfa93cbf3b78cba6df9554a9271",
+  "notes": "Fixes the navigation bar turning see-through after you tap search."
 }
