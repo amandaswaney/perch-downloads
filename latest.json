@@ -1,7 +1,7 @@
 {
-  "version": "1.7.1",
-  "file": "perch-1.7.1.apk",
-  "size": 98401678,
-  "sha256": "6d4c07939b076c23b7818823cef64f4cf886ccfa93cbf3b78cba6df9554a9271",
-  "notes": "Fixes the navigation bar turning see-through after you tap search."
+  "version": "1.8",
+  "file": "perch-1.8.apk",
+  "size": 98412086,
+  "sha256": "006ddfcf0f875cd29281ff66ffde6bb4f72b0296a7e115084b9716800337593f",
+  "notes": "One pill-shaped bar with back, new tab, tabs and forward. Opens on a new tab. Empty new tabs close by themselves, and ones with typed text wait for you. Tab search is next to Reorder."
 }
