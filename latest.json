@@ -1,7 +1,7 @@
 {
-  "version": "1.9",
-  "file": "perch-1.9.apk",
-  "size": 98415834,
-  "sha256": "28c2a4be2a72d247fccdf33a91edb238782af89744c7c4ddbde5edfc9ceb8aa9",
-  "notes": "Upright videos have all controls in one row at the bottom, with the timeline from edge to edge above it. Double tap to skip looks better. Press and hold an image to download it."
+  "version": "1.10",
+  "file": "perch-1.10.apk",
+  "size": 98761769,
+  "sha256": "20d567e8602a1509f65f628cc15fe4430ea92c693cc892c153f7f3c84d78f7c3",
+  "notes": "The preview while dragging the timeline shows the video instead of black. Hold a video to play it at 2x. Reading view for articles, in the page menu. Unnecessary cookies are rejected for you, with a switch in Settings."
 }
